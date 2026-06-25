@@ -1,6 +1,5 @@
-# 🪙 My NFT Marketplace (MyMarketPlace)
+# 🪙 3-2 웹어플리케이션 보안 (캡스톤) My NFT Marketplace
 
-> **개발자**: 92015374 이태연
 > **운영 네트워크**: Ethereum Sepolia Testnet
 
 Sepolia 테스트넷 기반으로 동작하는 탈중앙화 NFT 마켓플레이스 웹 어플리케이션입니다. 사용자는 자체 ERC-20 토큰(`MNTK`)을 획득하고, 직접 이미지를 IPFS에 업로드하여 NFT를 발행(`Mint`)할 수 있으며, 마켓플레이스에서 이를 거래할 수 있습니다.
